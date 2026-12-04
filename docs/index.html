@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Parkinson's Support Ireland</title>
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;800&display=swap" rel="stylesheet">
+  <script>
+        document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
+  </script>
   <link rel="stylesheet" href="assets/app.css">
 </head>
 <body class="bg-background text-text font-display">
@@ -17,7 +20,7 @@
         <img src="images/logo.svg" alt="Parkinson's Support Ireland home" class="h-10 w-10">
       </a>
 
-      <ul class="hidden md:flex items-center gap-10 font-semibold">
+      <ul class="hidden md:flex flex-1 items-center justify-between ml-16 font-semibold">
         <li><a href="index.html" class="hover:underline focus-visible:outline-3 focus-visible:outline-border">Home</a></li>
         <li><a href="how-it-works.html" class="hover:underline focus-visible:outline-3 focus-visible:outline-border">Features</a></li>
         <li><a href="process.html" class="hover:underline focus-visible:outline-3 focus-visible:outline-border">About</a></li>
@@ -50,19 +53,31 @@
   <main class="max-w-5xl mx-auto px-4">
 
     <!-- Hero -->
-    <section class="bg-[url('../images/hero.jpg')] bg-cover bg-center rounded-xl min-h-80 flex items-center">
-      <div class="bg-mauve/80 border-2 border-border rounded-2xl p-6 md:p-8 w-full">
+    <section class="bg-[url('../images/hero.png')] bg-cover bg-center rounded-xl px-6 md:px-10 pt-10 pb-20 md:pb-28">
+      <div class="relative bg-mauve/80 border-2 border-border rounded-2xl px-6 md:px-8 pt-4 pb-12">
 
         <h1 class="text-on-dark text-4xl md:text-6xl font-extrabold leading-tight">
           Welcome to parkinson's support Ireland<span class="text-salmon">*</span>
         </h1>
 
         <a href="#"
-          class="inline-flex items-center gap-2 mt-6 bg-brown-dark text-on-dark border-2 border-border rounded-xl shadow-[4px_4px_0_var(--color-border)] px-5 py-3 font-semibold hover:bg-brown focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-on-dark">
+          class="absolute left-0 -bottom-6 inline-flex items-center gap-2 bg-brown-dark text-on-dark border-2 border-border rounded-2xl shadow-hard px-4 py-2 font-semibold hover:bg-brown focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-on-dark">
           <img src="images/phone icon.svg" alt="" class="h-6 w-6">
           Contact a counsellor
         </a>
 
+      </div>
+    </section>
+
+        <!-- What we offer -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-16">
+      <div class="bg-brown text-on-dark border-2 border-border rounded-xl shadow-hard p-6">
+        <h2 class="text-2xl font-extrabold">What We Offer</h2>
+        <p class="mt-1">Tailor a solution for you and your family</p>
+        <a href="#" class="block md:w-3/4 mt-4 bg-brown-dark text-on-dark text-center border-2 border-border rounded-full shadow-hard py-3 font-bold hover:bg-mauve focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-on-dark">Go</a>
+      </div>
+      <div class="bg-purple border-2 border-purple-dark rounded-xl shadow-hard p-6 flex items-center justify-center">
+        <p class="text-on-dark text-3xl md:text-4xl font-extrabold uppercase text-center">Tailored<br>for you!</p>
       </div>
     </section>
 
@@ -87,6 +102,126 @@
         <p class="mt-2 font-semibold">In the profile page you can see and change your personal details.</p>
       </a>
 
+    </section>
+
+           <!-- From our users -->
+    <section class="my-16 space-y-16">
+
+      <div class="relative">
+        <div class="relative">
+          <img src="images/person1.png" alt="" class="w-full">
+          <h2 class="absolute left-0 top-[29.7%] -translate-y-full bg-mauve text-on-dark text-xl md:text-2xl font-semibold px-6 py-2 rounded-t-xl border-2 border-b-0 border-border">From our users</h2>
+        </div>
+        <figure class="mt-4 md:mt-0 md:absolute md:left-6 md:top-[65%] md:-translate-y-1/2 bg-quote text-on-light rounded-xl p-4 max-w-sm">
+          <blockquote>"For the first time, I felt like I had someone who <strong>truly understood</strong> what I was going through."</blockquote>
+          <figcaption class="text-sm mt-2 text-right">— Johnny, Living with Parkinson's</figcaption>
+        </figure>
+      </div>
+
+      <div class="relative">
+        <img src="images/person2.png" alt="" class="w-full">
+        <figure class="mt-4 md:mt-0 md:absolute md:right-6 md:top-[65%] md:-translate-y-1/2 bg-quote-blue text-on-light rounded-xl p-4 max-w-sm">
+          <blockquote>"Living with dyspraxia can sometimes feel overwhelming, but this app has made getting support <strong>so much easier</strong>."</blockquote>
+          <figcaption class="text-sm mt-2 text-right">— James, Living with Dyspraxia</figcaption>
+        </figure>
+      </div>
+
+    </section>
+
+    <!-- 3 easy steps -->
+    <section class="my-16 text-center">
+      <h2 class="text-3xl font-extrabold">Find support in 3 <span class="text-green">easy steps</span></h2>
+      <div class="relative mt-10">
+        <div class="absolute top-10 left-1/6 right-1/6 h-2 bg-step"></div>
+        <ol class="relative grid grid-cols-3 gap-4">
+          <li>
+            <span class="mx-auto flex items-center justify-center size-20 rounded-full bg-step text-on-light text-4xl font-extrabold">1</span>
+            <p class="mt-4 font-semibold">Find the right counsellor for you.</p>
+          </li>
+          <li>
+            <span class="mx-auto flex items-center justify-center size-20 rounded-full bg-step text-on-light text-4xl font-extrabold">2</span>
+            <p class="mt-4 font-semibold">Book your free call on the app.</p>
+          </li>
+          <li>
+            <span class="mx-auto flex items-center justify-center size-20 rounded-full bg-step text-on-light text-4xl font-extrabold">3</span>
+            <p class="mt-4 font-semibold">Schedule a time and date.</p>
+          </li>
+        </ol>
+      </div>
+      <a href="#" class="inline-flex items-center gap-2 mt-10 bg-brown-dark text-on-dark border-2 border-border rounded-xl shadow-hard px-5 py-3 font-semibold hover:bg-brown focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-border">
+        <img src="images/phone icon.svg" alt="" class="h-6 w-6">
+        Contact a counsellor
+      </a>
+    </section>
+
+    <!-- Reviews -->
+    <section class="my-16 bg-brown border-2 border-border rounded-xl p-6 md:p-10 space-y-8">
+      <figure class="flex items-center gap-6">
+        <img src="images/review-1.png" alt="" class="size-24 shrink-0 rounded-full border-2 border-border object-cover">
+        <div class="bg-on-dark text-on-light rounded-xl p-4 max-w-sm">
+          <p class="text-star text-3xl" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+          <blockquote class="mt-1">Really helpful and easy to use. Would definitely recommend!</blockquote>
+          <figcaption class="text-sm mt-1">November 25, 2026</figcaption>
+        </div>
+      </figure>
+      <figure class="flex items-center gap-6 md:ml-32">
+        <img src="images/review-2.png" alt="" class="size-24 shrink-0 rounded-full border-2 border-border object-cover">
+        <div class="bg-on-dark text-on-light rounded-xl p-4 max-w-sm">
+          <p class="text-star text-3xl" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+          <blockquote class="mt-1">Lovely website, everything is clear and easy to find!</blockquote>
+          <figcaption class="text-sm mt-1">August 15, 2026</figcaption>
+        </div>
+      </figure>
+    </section>
+
+    <!-- Mobile app -->
+    <section class="my-16 bg-brown border-2 border-border rounded-xl p-6 md:p-10 text-center">
+      <h2 class="text-on-dark text-4xl md:text-5xl font-extrabold">Try our mobile app<br>for easier access!</h2>
+      <img src="images/appmock.png" alt="The Parkinson's Support Ireland app home screen" class="mx-auto mt-8 w-full max-w-sm">
+      <div class="flex flex-wrap justify-center gap-6 mt-8">
+        <a href="#" class="focus-visible:outline-3 focus-visible:outline-on-dark"><img src="images/apple.png" alt="Get it on Google Play" class="h-14"></a>
+        <a href="#" class="focus-visible:outline-3 focus-visible:outline-on-dark"><img src="images/google.png" alt="Download on the App Store" class="h-14"></a>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="my-16">
+      <h2 class="text-3xl font-extrabold text-center">Frequently asked questions</h2>
+      <div class="max-w-xl mx-auto mt-8 space-y-4">
+
+        <details class="group">
+          <summary class="flex items-center gap-4 cursor-pointer list-none rounded focus-visible:outline-3 focus-visible:outline-border">
+            <span class="bg-faq text-on-light rounded px-3 py-2 transition group-open:rotate-180">▼</span>
+            <span class="flex-1 bg-faq text-on-light rounded px-4 py-2">1. What is counselling, and how can it help me?</span>
+          </summary>
+          <p class="mt-2 ml-14">Counselling gives you a safe space to talk about your feelings, worries and everyday challenges, with support that is understanding of dyspraxia and Parkinson’s.</p>
+        </details>
+
+        <details class="group">
+          <summary class="flex items-center gap-4 cursor-pointer list-none rounded focus-visible:outline-3 focus-visible:outline-border">
+            <span class="bg-faq text-on-light rounded px-3 py-2 transition group-open:rotate-180">▼</span>
+            <span class="flex-1 bg-faq text-on-light rounded px-4 py-2">2. How do I book an appointment?</span>
+          </summary>
+          <p class="mt-2 ml-14">You can book an appointment by choosing a counsellor, selecting a suitable day and time, and confirming your booking through the app.</p>
+        </details>
+
+        <details class="group">
+          <summary class="flex items-center gap-4 cursor-pointer list-none rounded focus-visible:outline-3 focus-visible:outline-border">
+            <span class="bg-faq text-on-light rounded px-3 py-2 transition group-open:rotate-180">▼</span>
+            <span class="flex-1 bg-faq text-on-light rounded px-4 py-2">3. What happens in my first session?</span>
+          </summary>
+          <p class="mt-2 ml-14">Your first session is a chance to meet your counsellor, talk about what you need help with, and discuss how counselling can support you.</p>
+        </details>
+
+        <details class="group">
+          <summary class="flex items-center gap-4 cursor-pointer list-none rounded focus-visible:outline-3 focus-visible:outline-border">
+            <span class="bg-faq text-on-light rounded px-3 py-2 transition group-open:rotate-180">▼</span>
+            <span class="flex-1 bg-faq text-on-light rounded px-4 py-2">4. Can I bring someone with me?</span>
+          </summary>
+          <p class="mt-2 ml-14">Yes, you can bring someone with you if it helps you feel more comfortable. You can discuss this with your counsellor before your session.</p>
+        </details>
+
+      </div>
     </section>
 
   </main>

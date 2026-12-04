@@ -3,6 +3,9 @@
 @custom-variant dark ([data-theme="dark"] &);
 
 @theme {
+  --color-star: #ffdd00;
+  --color-faq: #f0f0f0;
+  --shadow-hard: 4px 4px 0 var(--color-border);
   --color-lilac: #cfaee3;
   --color-purple: #ae91c0;
   --color-purple-dark: #a269c5;
