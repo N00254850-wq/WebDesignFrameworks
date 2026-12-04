@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parkinson's Support Ireland</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/app.css">
+</head>
+<body class="bg-background text-text font-display">
+
+  <!-- Nav bar -->
+  <header class="max-w-5xl mx-auto px-4 py-4">
+    <nav class="flex items-center justify-between">
+
+      <a href="index.html" class="rounded focus-visible:outline-3 focus-visible:outline-border">
+        <img src="images/logo.svg" alt="Parkinson's Support Ireland home" class="h-10 w-10">
+      </a>
+
+      <ul class="hidden md:flex items-center gap-10 font-semibold">
+        <li><a href="index.html" class="hover:underline focus-visible:outline-3 focus-visible:outline-border">Home</a></li>
+        <li><a href="how-it-works.html" class="hover:underline focus-visible:outline-3 focus-visible:outline-border">Features</a></li>
+        <li><a href="process.html" class="hover:underline focus-visible:outline-3 focus-visible:outline-border">About</a></li>
+        <li><a href="#" class="hover:underline focus-visible:outline-3 focus-visible:outline-border">Help</a></li>
+        <li>
+          <button type="button" data-theme-toggle aria-pressed="false"
+            class="btn rounded-full bg-accent text-background px-5 py-2 font-semibold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-border">
+            Dark mode
+          </button>
+        </li>
+      </ul>
+
+      <details class="md:hidden relative">
+        <summary class="list-none cursor-pointer p-2 focus-visible:outline-3 focus-visible:outline-border" aria-label="Menu">
+          <span class="block w-7 h-0.5 bg-text mb-1.5"></span>
+          <span class="block w-7 h-0.5 bg-text mb-1.5"></span>
+          <span class="block w-7 h-0.5 bg-text"></span>
+        </summary>
+        <ul class="absolute right-0 mt-2 w-48 bg-background border-2 border-border rounded-xl p-2 flex flex-col font-semibold z-10">
+          <li><a href="index.html" class="block rounded px-4 py-3 hover:bg-lilac hover:text-on-light">Home</a></li>
+          <li><a href="how-it-works.html" class="block rounded px-4 py-3 hover:bg-lilac hover:text-on-light">Features</a></li>
+          <li><a href="process.html" class="block rounded px-4 py-3 hover:bg-lilac hover:text-on-light">About</a></li>
+          <li><a href="#" class="block rounded px-4 py-3 hover:bg-lilac hover:text-on-light">Help</a></li>
+        </ul>
+      </details>
+
+    </nav>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4">
+
+    <!-- Hero -->
+    <section class="bg-[url('../images/hero.jpg')] bg-cover bg-center rounded-xl min-h-80 flex items-center">
+      <div class="bg-mauve/80 border-2 border-border rounded-2xl p-6 md:p-8 w-full">
+
+        <h1 class="text-on-dark text-4xl md:text-6xl font-extrabold leading-tight">
+          Welcome to parkinson's support Ireland<span class="text-salmon">*</span>
+        </h1>
+
+        <a href="#"
+          class="inline-flex items-center gap-2 mt-6 bg-brown-dark text-on-dark border-2 border-border rounded-xl shadow-[4px_4px_0_var(--color-border)] px-5 py-3 font-semibold hover:bg-brown focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-on-dark">
+          <img src="images/phone icon.svg" alt="" class="h-6 w-6">
+          Contact a counsellor
+        </a>
+
+      </div>
+    </section>
+
+    <!-- Three cards -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-4 my-16">
+
+      <a href="#" class="bg-lilac text-on-light border-2 border-purple-dark rounded-xl shadow-[4px_4px_0_var(--color-border)] p-6 text-center hover:-translate-y-1 transition focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-border">
+        <img src="images/messages.svg" alt="" class="h-12 w-12 mx-auto">
+        <h2 class="text-3xl mt-2">Messages</h2>
+        <p class="mt-2 font-semibold">In the messages page you can chat with your counsellor and talk about how you are feeling.</p>
+      </a>
+
+      <a href="#" class="bg-butter text-on-light border-2 border-border rounded-xl shadow-[4px_4px_0_var(--color-border)] p-6 text-center hover:-translate-y-1 transition focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-border">
+        <img src="images/calendar.svg" alt="" class="h-12 w-12 mx-auto">
+        <h2 class="text-3xl mt-2">Calendar</h2>
+        <p class="mt-2 font-semibold">In the calendar you can see your counselling appointments and track sessions.</p>
+      </a>
+
+      <a href="#" class="bg-salmon text-on-light border-2 border-border rounded-xl shadow-[4px_4px_0_var(--color-border)] p-6 text-center hover:-translate-y-1 transition focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-border">
+        <img src="images/profile.svg" alt="" class="h-12 w-12 mx-auto">
+        <h2 class="text-3xl mt-2">Profile</h2>
+        <p class="mt-2 font-semibold">In the profile page you can see and change your personal details.</p>
+      </a>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
