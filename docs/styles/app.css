@@ -2,10 +2,21 @@
 
 @custom-variant dark ([data-theme="dark"] &);
 
+/* Background image for the hero, used as a class (bg-hero) */
+@utility bg-hero {
+  background-image: url("../images/hero.png");
+}
+
 @theme {
+  /* Remove Tailwind's default palette so only my colours build classes */
+  --color-*: initial;
+
+  /* Palette (from my Figma colour variables) */
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-plum-950: #1b1418;
   --color-star: #ffdd00;
   --color-faq: #f0f0f0;
-  --shadow-hard: 4px 4px 0 var(--color-border);
   --color-lilac: #cfaee3;
   --color-purple: #ae91c0;
   --color-purple-dark: #a269c5;
@@ -19,19 +30,31 @@
   --color-quote: #f6f0f7;
   --color-quote-blue: #def6ff;
 
-  --color-on-light: #000000;
-  --color-on-dark: #ffffff;
+  /* Roles: each one points at a shade in the palette above */
+  --color-on-light: var(--color-black);
+  --color-on-dark: var(--color-white);
+  --color-background: var(--color-white);
+  --color-text: var(--color-black);
+  --color-accent: var(--color-brown-dark);
+  --color-border: var(--color-black);
 
-  --color-background: #ffffff;
-  --color-text: #000000;
-  --color-accent: #4b2b2c;
-  --color-border: #000000;
+  /* Fonts (Google Fonts) */
+  --font-display: "Baloo 2", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Baloo 2", ui-sans-serif, system-ui, sans-serif;
 
-  --font-display: "Baloo 2", sans-serif;
+  /* Text sizes in rem, fluid between mobile and desktop */
+  --text-display: clamp(2.25rem, 1.6rem + 3.2vw, 3.75rem);
+  --text-display--line-height: 1.1;
+  --text-h2: clamp(1.5rem, 1.25rem + 1.2vw, 2.25rem);
+  --text-h2--line-height: 1.2;
+  --text-lead: clamp(1.125rem, 1.05rem + 0.4vw, 1.375rem);
+  --text-lead--line-height: 1.5;
+
+  --shadow-hard: 4px 4px 0 var(--color-border);
 }
 
 [data-theme="dark"] {
-  --color-background: #1b1418;
-  --color-text: #ffffff;
-  --color-accent: #cfaee3;
+  --color-background: var(--color-plum-950);
+  --color-text: var(--color-white);
+  --color-accent: var(--color-lilac);
 }
