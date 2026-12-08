@@ -2,16 +2,13 @@
 
 @custom-variant dark ([data-theme="dark"] &);
 
-/* Background image for the hero, used as a class (bg-hero) */
 @utility bg-hero {
   background-image: url("../images/hero.png");
 }
 
 @theme {
-  /* Remove Tailwind's default palette so only my colours build classes */
   --color-*: initial;
 
-  /* Palette (from my Figma colour variables) */
   --color-white: #ffffff;
   --color-black: #000000;
   --color-plum-950: #1b1418;
@@ -30,19 +27,17 @@
   --color-quote: #f6f0f7;
   --color-quote-blue: #def6ff;
 
-  /* Roles: each one points at a shade in the palette above */
   --color-on-light: var(--color-black);
   --color-on-dark: var(--color-white);
   --color-background: var(--color-white);
   --color-text: var(--color-black);
   --color-accent: var(--color-brown-dark);
   --color-border: var(--color-black);
+  --color-highlight: var(--color-mauve);
 
-  /* Fonts (Google Fonts) */
   --font-display: "Baloo 2", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Baloo 2", ui-sans-serif, system-ui, sans-serif;
 
-  /* Text sizes in rem, fluid between mobile and desktop */
   --text-display: clamp(2.25rem, 1.6rem + 3.2vw, 3.75rem);
   --text-display--line-height: 1.1;
   --text-h2: clamp(1.5rem, 1.25rem + 1.2vw, 2.25rem);
@@ -57,4 +52,6 @@
   --color-background: var(--color-plum-950);
   --color-text: var(--color-white);
   --color-accent: var(--color-lilac);
+  --color-border: var(--color-lilac);
+  --color-highlight: var(--color-lilac);
 }

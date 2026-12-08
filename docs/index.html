@@ -8,7 +8,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&display=swap" rel="stylesheet">
   <script>
-        document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
+    let savedTheme = "light";
+    try {
+      savedTheme = localStorage.getItem("theme") || "light";
+    } catch (error) {}
+    document.documentElement.dataset.theme = savedTheme;
   </script>
   <link rel="stylesheet" href="assets/app.css">
 </head>
@@ -46,6 +50,12 @@
           <li><a href="how-it-works.html" class="block rounded px-4 py-3 hover:bg-lilac hover:text-on-light focus-visible:outline-3 focus-visible:outline-border">Features</a></li>
           <li><a href="process.html" class="block rounded px-4 py-3 hover:bg-lilac hover:text-on-light focus-visible:outline-3 focus-visible:outline-border">About</a></li>
           <li><a href="#" class="block rounded px-4 py-3 hover:bg-lilac hover:text-on-light focus-visible:outline-3 focus-visible:outline-border">Help</a></li>
+          <li class="p-2">
+            <button type="button" data-theme-toggle aria-pressed="false"
+              class="btn w-full rounded-full bg-accent text-background px-5 py-2 font-semibold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-border">
+              Dark mode
+            </button>
+          </li>
         </ul>
       </details>
 
@@ -114,7 +124,7 @@
 
       <div class="relative">
         <div class="relative">
-          <img src="images/person1.png" alt="" class="w-full">
+          <img src="images/person1.png" alt="" class="w-full dark:brightness-85">
           <h2 class="absolute left-0 top-3/10 -translate-y-full bg-mauve text-on-dark text-xl md:text-2xl font-semibold px-6 py-2 rounded-t-xl border-2 border-b-0 border-border">From our users</h2>
         </div>
         <figure class="mt-4 md:mt-0 md:absolute md:left-6 md:top-13/20 md:-translate-y-1/2 bg-quote text-on-light rounded-xl p-4 max-w-sm">
@@ -135,7 +145,7 @@
 
     <!-- 3 easy steps -->
     <section class="my-16 text-center">
-      <h2 class="text-h2 font-extrabold">Find support in 3 <span class="text-mauve">easy steps</span></h2>
+      <h2 class="text-h2 font-extrabold">Find support in 3 <span class="text-highlight">easy steps</span></h2>
       <div class="relative mt-10">
         <div class="absolute top-10 left-1/6 right-1/6 h-2 bg-step"></div>
         <ol class="relative grid grid-cols-3 gap-4">
@@ -231,5 +241,6 @@
 
   </main>
 
+  <script src="assets/theme.js" defer></script>
 </body>
 </html>
