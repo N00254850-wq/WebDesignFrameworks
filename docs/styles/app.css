@@ -1,4 +1,65 @@
 @import "tailwindcss";
 
-/* Your site's design tokens go in an @theme block here, from your own Figma
-   variables. That is week 7. Until then this file only imports Tailwind. */
+/* Dark mode follows data-theme="dark" on <html> (set by theme.js) */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme {
+  /* Font */
+  --font-display: "Baloo 2", system-ui, sans-serif;
+
+  /* Text sizes */
+  --text-display: clamp(2rem, 5vw, 3.25rem);
+  --text-display--line-height: 1.1;
+  --text-h2: clamp(1.5rem, 3vw, 2rem);
+  --text-h2--line-height: 1.2;
+  --text-lead: 1.25rem;
+  --text-lead--line-height: 1.5;
+
+  /* Shadow */
+  --shadow-hard: 4px 4px 0 0 #000000;
+
+  /* Colour variables (from my design) */
+  --color-mauve: #7d5a6c;        /* Primary colour */
+  --color-plum: #8c6a80;         /* Hero plum */
+  --color-lilac: #c9aee3;        /* Accent colour / Lilac */
+  --color-paper: #ffffff;        /* Paper */
+  --color-butter: #ffff99;       /* Contrast */
+  --color-brown: #7d5f5f;        /* Contrast brown */
+  --color-ink: #000000;          /* Ink */
+  --color-salmon: #eba897;       /* Coral */
+  --color-brown-dark: #472d2d;   /* Dark brown */
+  --color-quote: #ffffc4;        /* Quote yellow */
+  --color-quote-blue: #e3f2fd;   /* Quote blue */
+  --color-faq: #efeff0;          /* Surface grey */
+
+  /* Extra colours used on the page */
+  --color-purple: #ae93c9;       /* "Tailored for you" box */
+  --color-purple-dark: #8e5fc9;  /* its border */
+  --color-step: #e6daf5;         /* 3 easy steps circles + line */
+  --color-star: #ffd43b;         /* review stars */
+  --color-highlight: #3f9135;    /* "easy steps" green */
+
+  /* Text that always sits on dark or light boxes */
+  --color-on-dark: #ffffff;
+  --color-on-light: #000000;
+
+  /* Colours that change in dark mode */
+  --color-background: #ffffff;
+  --color-text: #000000;
+  --color-border: #000000;
+  --color-accent: #472d2d;
+}
+
+/* Dark mode versions */
+[data-theme="dark"] {
+  --color-background: #2a2027;
+  --color-text: #f5eef2;
+  --color-border: #f5eef2;
+  --color-accent: #c9aee3;
+  --color-highlight: #8fd47f;
+}
+
+/* Hero background photo */
+@utility bg-hero {
+  background-image: url("../images/hero.png");
+}

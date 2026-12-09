@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Process | Parkinson's Support Ireland</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    let savedTheme = "light";
+    try {
+      savedTheme = localStorage.getItem("theme") || "light";
+    } catch (error) {}
+    document.documentElement.dataset.theme = savedTheme;
+  </script>
+  <link rel="stylesheet" href="assets/app.css">
+</head>
+<body class="bg-background text-text font-display">
+
+  <!-- Nav bar -->
+  <header class="max-w-5xl mx-auto px-4 py-4">
+    <nav class="flex items-center justify-between">
+
+      <a href="index.html" class="rounded focus-visible:outline-3 focus-visible:outline-border">
+        <img src="images/logo.svg" alt="Parkinson's Support Ireland home" class="h-10 w-10">
+      </a>
+
+      <ul class="hidden md:flex flex-1 items-center justify-between ml-16 font-semibold">
+        <li><a href="index.html" class="hover:underline focus-visible:outline-3 focus-visible:outline-border">Home</a></li>
+        <li><a href="how-it-works.html" class="hover:underline focus-visible:outline-3 focus-visible:outline-border">Features</a></li>
+        <li><a href="process.html" class="hover:underline focus-visible:outline-3 focus-visible:outline-border">About</a></li>
+        <li><a href="#" class="hover:underline focus-visible:outline-3 focus-visible:outline-border">Help</a></li>
+        <li>
+          <button type="button" data-theme-toggle aria-pressed="false"
+            class="btn rounded-full bg-accent text-background px-5 py-2 font-semibold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-border">
+            Dark mode
+          </button>
+        </li>
+      </ul>
+
+      <details class="md:hidden relative">
+        <summary class="list-none cursor-pointer p-2 focus-visible:outline-3 focus-visible:outline-border" aria-label="Menu">
+          <span class="block w-7 h-0.5 bg-text mb-1.5"></span>
+          <span class="block w-7 h-0.5 bg-text mb-1.5"></span>
+          <span class="block w-7 h-0.5 bg-text"></span>
+        </summary>
+        <ul class="absolute right-0 mt-2 w-48 bg-background border-2 border-border rounded-xl p-2 flex flex-col font-semibold z-10">
+          <li><a href="index.html" class="block rounded px-4 py-3 hover:bg-lilac hover:text-on-light focus-visible:outline-3 focus-visible:outline-border">Home</a></li>
+          <li><a href="how-it-works.html" class="block rounded px-4 py-3 hover:bg-lilac hover:text-on-light focus-visible:outline-3 focus-visible:outline-border">Features</a></li>
+          <li><a href="process.html" class="block rounded px-4 py-3 hover:bg-lilac hover:text-on-light focus-visible:outline-3 focus-visible:outline-border">About</a></li>
+          <li><a href="#" class="block rounded px-4 py-3 hover:bg-lilac hover:text-on-light focus-visible:outline-3 focus-visible:outline-border">Help</a></li>
+          <li class="p-2">
+            <button type="button" data-theme-toggle aria-pressed="false"
+              class="btn w-full rounded-full bg-accent text-background px-5 py-2 font-semibold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-border">
+              Dark mode
+            </button>
+          </li>
+        </ul>
+      </details>
+
+    </nav>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 pb-16">
+
+    <h1 class="text-display font-extrabold text-center underline underline-offset-8 mt-6">My Process</h1>
+
+    <!-- Step 1 -->
+    <section class="mt-12">
+      <h2 class="text-2xl font-bold">Step 1: Understanding my user</h2>
+      <p class="mt-2 text-lg">
+        To start this project off, I first researched what people experiencing Parkinson's disease and dyspraxia struggle with.
+        My goal was to find what makes everyday digital tasks difficult for them instead of guessing or assuming.
+      </p>
+      <img src="images/step%201.png" alt="Two photos: an older person's hands holding a smartphone, and an older man looking confused at his phone" class="mt-6 w-full">
+    </section>
+
+    <!-- Step 2 -->
+    <section class="mt-16">
+      <h2 class="text-2xl font-bold">Step 2: Finding the problem</h2>
+      <p class="mt-2 text-lg">
+        After analysing what I found, I saw that the biggest problems were physical and mental.
+        People with Parkinson's can have tremors and stiff hands, which makes small buttons hard to tap.
+        People with dyspraxia can struggle with coordination and with screens that have too much going on.
+        For example, tight busy pages and tiny buttons are difficult to use.
+      </p>
+      <img src="images/step%202.png"
+        alt="Poster: designing for users with physical or motor disabilities. Do make large clickable actions, give form fields space, design for keyboard use, design with touchscreens in mind and provide shortcuts. Don't demand precision, bunch interactions together, require lots of mouse movement, use short time-outs or require lots of typing and scrolling."
+        class="mx-auto mt-6 w-full max-w-md rounded-xl border-2 border-border">
+    </section>
+
+    <!-- Step 3 -->
+    <section class="mt-16">
+      <h2 class="text-2xl font-bold">Step 3: Prototyping and simplifying</h2>
+      <p class="mt-2 text-lg">
+        I made several desktop prototypes to test layouts and colours. My early versions did not use the space effectively and had
+        everything quite tightly packed together. I decided to remove one of the more unnecessary cards, Alerts, because it took up
+        a lot of space and wasn't actually necessary.
+      </p>
+      <p class="mt-2 text-lg">
+        Each card had an icon with the same blue variant, which did not look pleasant or make the buttons look different.
+        I replaced these with more padding and different colours to make the website clearer.
+      </p>
+
+      <figure class="mt-8">
+        <figcaption class="text-4xl font-extrabold text-red-600">Before</figcaption>
+        <img src="images/step%203%20first%20image.png"
+          alt="Early prototype: a pale blue page with a faded welcome banner, four tightly packed blue cards for Calendar, Messages, Profile and Alerts, and a Contact my counsellor button"
+          class="mt-2 w-full">
+      </figure>
+
+      <figure class="mt-10">
+        <figcaption class="text-4xl font-extrabold text-green-700">After</figcaption>
+        <img src="images/step%203%20seconds%20image.png"
+          alt="Final design: a photo hero with the welcome message, What We Offer and Tailored for you boxes, and three spaced-out cards in lilac, yellow and salmon for Messages, Calendar and Profile"
+          class="mt-2 w-full border-2 border-border">
+      </figure>
+    </section>
+
+    <!-- Step 4 -->
+    <section class="mt-16">
+      <h2 class="text-2xl font-bold">Step 4: Making it more relatable</h2>
+      <p class="mt-2 text-lg">
+        I decided to add in some sections on my page listed as "From our users" so people know this is a website they can trust.
+        I wanted this to feel more like a comfortable, safe place rather than just a typical commercial website.
+      </p>
+      <img src="images/step%204.png" alt="The From our users sections: Johnny's quote about living with Parkinson's and James's quote about living with dyspraxia" class="mt-8 w-full">
+    </section>
+
+    <div class="mt-16 text-center">
+      <a href="index.html" class="inline-flex items-center gap-2 bg-brown-dark text-on-dark border-2 border-border rounded-xl shadow-hard px-5 py-3 font-semibold hover:bg-brown focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-border">
+        Back to home
+      </a>
+    </div>
+
+  </main>
+
+  <script src="assets/theme.js" defer></script>
+</body>
+</html>
